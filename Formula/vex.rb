@@ -1,20 +1,20 @@
 class Vex < Formula
   desc "Fast hybrid structural + semantic code search (vector + index)"
   homepage "https://github.com/tenatarika/vex"
-  version "1.28.0"
+  version "1.29.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tenatarika/vex/releases/download/v1.28.0/vex-aarch64-apple-darwin.tar.gz"
-      sha256 "2375bf120b9dd1a8ccb2d3b4f806714469fb7af19e7978e2b493c5e4647128a5"
+      url "https://github.com/tenatarika/vex/releases/download/v1.29.0/vex-aarch64-apple-darwin.tar.gz"
+      sha256 "781a6e2e8a5b2760dae14dc785a65cbf867011b52940093b4f4c638b39e1575c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/tenatarika/vex/releases/download/v1.28.0/vex-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5d92ea82b884435bb6473370f4124d41359ff5f5fdc57ec94527a3b4bdaa767c"
+      url "https://github.com/tenatarika/vex/releases/download/v1.29.0/vex-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "243adf51d9bb0f0fb6d9f400b895f90581a1a0c9a168fb7e5790413e66fdb7d1"
     end
   end
 
